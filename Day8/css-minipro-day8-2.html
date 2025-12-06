@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 2</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f0f0f0;
+        padding: 40px;
+    }
+
+    .feature-section {
+        max-width: 1100px;
+        margin: auto;
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    .feature-title {
+        font-size: 28px;
+        font-weight: bold;
+        margin-bottom: 25px;
+    }
+    .features {
+        display: flex;
+        flex-wrap: wrap;              
+        gap: 20px;
+        justify-content: center;
+    }
+    .feature-card {
+        background: #ffffff;
+        padding: 20px;
+        border-radius: 10px;
+        width: 30%;
+        min-width: 250px;
+        border: 1px solid #ddd;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.07);
+        flex-grow: 1;                
+    }
+
+    .feature-img {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 10px;
+        align-self: center;          
+    }
+
+    .feature-title-text {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 8px;
+    }
+
+    .feature-desc {
+        font-size: 15px;
+        color: #555;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="feature-section">
+    <div class="feature-title">Our Features</div>
+
+    <div class="features">
+
+        <div class="feature-card">
+            <img src="fe1.jpg" class="feature-img" alt="Feature 1">
+            <div class="feature-title-text">Fast Performance</div>
+            <div class="feature-desc">Experience lightning-fast load times.</div>
+        </div>
+
+        <div class="feature-card" style="flex-grow: 2;"> 
+            <img src="fe2.jpg" class="feature-img" alt="Feature 2">
+            <div class="feature-title-text">Secure Platform</div>
+            <div class="feature-desc">Enhanced security to protect your data.</div>
+        </div>
+
+    
+        <div class="feature-card">
+            <img src="fe3.jpg" class="feature-img" alt="Feature 3">
+            <div class="feature-title-text">Easy Integration</div>
+            <div class="feature-desc">Seamless integration with your tools.</div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 5</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        padding: 40px;
+    }
+
+    .pricing-section {
+        max-width: 1100px;
+        margin: auto;
+        text-align: center;
+    }
+
+    .pricing-title {
+        font-size: 30px;
+        font-weight: bold;
+        margin-bottom: 30px;
+    }
+
+    /* FLEXBOX ROW */
+    .pricing-container {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .plan {
+        background: white;
+        padding: 25px;
+        border-radius: 12px;
+        width: 28%;
+        min-width: 260px;
+        border: 1px solid #ddd;
+        transition: transform 0.3s ease;
+        text-align: center;
+    }
+    .plan:hover {
+        transform: scale(1.06);
+    }
+
+    .highlight {
+        flex-grow: 1; 
+        background: linear-gradient(135deg, #6fa8ff, #3a7bd5);
+        color: white;
+        border: none;
+        box-shadow: 0px 6px 18px rgba(0,0,0,0.25);
+    }
+
+    .price {
+        font-size: 32px;
+        font-weight: bold;
+        margin: 12px 0;
+    }
+
+    .feature {
+        margin: 6px 0;
+        font-size: 16px;
+    }
+
+    .btn {
+        margin-top: 15px;
+        display: inline-block;
+        padding: 10px 20px;
+        background: #3a7bd5;
+        color: white;
+        border-radius: 6px;
+        text-decoration: none;
+        font-size: 16px;
+    }
+
+    .highlight .btn {
+        background: white;
+        color: #3a7bd5;
+        font-weight: bold;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="pricing-section">
+<div class="pricing-title">Our Pricing Plans</div>
+<div class="pricing-container">
+
+        <div class="plan">
+            <h3>Basic</h3>
+            <div class="price">Rs.5999/mo</div>
+            <div class="feature">✔ 5 Projects</div>
+            <div class="feature">✔ Email Support</div>
+            <div class="feature">✔ Basic Tools</div>
+            <a href="#" class="btn">Choose Plan</a>
+        </div>
+         <div class="plan highlight">
+            <h3>Pro</h3>
+            <div class="price">Rs.7999</div>
+            <div class="feature">✔ 20 Projects</div>
+            <div class="feature">✔ Priority Support</div>
+            <div class="feature">✔ Premium Tools</div>
+            <a href="#" class="btn">Choose Plan</a>
+        </div>
+        <div class="plan">
+            <h3>Premium</h3>
+            <div class="price">Rs.9999/mo</div>
+            <div class="feature">✔ Unlimited Projects</div>
+            <div class="feature">✔ 24/7 Support</div>
+            <div class="feature">✔ All Features</div>
+            <a href="#" class="btn">Choose Plan</a>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
